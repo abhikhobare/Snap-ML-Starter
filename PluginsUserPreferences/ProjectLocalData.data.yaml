@@ -1,0 +1,6 @@
+data:
+  externalSources:
+    - 5ded07a8-44b7-455a-ac05-33939d65bf0a: /Users/akhobare/Downloads/converted_tflite/model_unquant.tflite
+    - a9681422-d445-4933-bead-34a776ab6bba: /Users/akhobare/Downloads/TerraTechs 11242025 WorldPotteryClass converted_tflite (2)/pottery_model.tflite
+    - c13c4cf2-b7da-47ef-9a33-8962148f68db: /Users/akhobare/Downloads/model_sherds.tflite
+    - dfe1f4d7-6914-451f-b970-85b3e4baff20: /Users/akhobare/Downloads/converted_tflite (1)/pottery_model_reduced.tflite
